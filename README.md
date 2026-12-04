@@ -15,6 +15,12 @@ The player controls a spaceship and must survive in an asteroid field by avoidin
 
 The objective is to survive as long as possible while achieving the highest score.
 
+# Gameplay
+
+Watch the Asteroids game in action 
+
+Link : https://youtu.be/Ixe4h9QeMIM
+
 # Features
 
 - Spaceship movement with acceleration and inertia.
